@@ -4,6 +4,8 @@
  * Regras da Tabela de Fretes Genoma Labs:
  * - São Paulo: SP = R$ 40,00
  * - Minas Gerais: MG = R$ 40,00
+ * - Rio de Janeiro: RJ = R$ 40,00
+ * - Espírito Santo: ES = R$ 40,00
  * - Centro-Oeste: DF e GO = R$ 40,00
  * - Sul: PR, SC e RS = R$ 40,00
  * - Mato Grosso: MT = R$ 70,00 (prevalece sobre Centro-Oeste)
@@ -185,6 +187,32 @@ export function calculateShippingByState(stateInput: string): ShippingCalculatio
       stateCode: code,
       stateName: name,
       regionName: 'Minas Gerais',
+      priceNumber: 40,
+      priceFormatted: 'R$ 40,00',
+      label: `Frete - ${name} (${code})`,
+    };
+  }
+
+  // 5. Regra Rio de Janeiro (R$ 40,00)
+  if (code === 'RJ') {
+    return {
+      hasRate: true,
+      stateCode: code,
+      stateName: name,
+      regionName: 'Rio de Janeiro',
+      priceNumber: 40,
+      priceFormatted: 'R$ 40,00',
+      label: `Frete - ${name} (${code})`,
+    };
+  }
+
+  // 6. Regra Espírito Santo (R$ 40,00)
+  if (code === 'ES') {
+    return {
+      hasRate: true,
+      stateCode: code,
+      stateName: name,
+      regionName: 'Espírito Santo',
       priceNumber: 40,
       priceFormatted: 'R$ 40,00',
       label: `Frete - ${name} (${code})`,

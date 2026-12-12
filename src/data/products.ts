@@ -91,6 +91,8 @@ export const PRODUCT_CATEGORIES: ProductCategory[] = [
 export const SHIPPING_RATES: ShippingItem[] = [
   { id: 'sp', region: 'São Paulo (SP)', price: 'R$ 40,00' },
   { id: 'mg', region: 'Minas Gerais (MG)', price: 'R$ 40,00' },
+  { id: 'rj', region: 'Rio de Janeiro (RJ)', price: 'R$ 40,00' },
+  { id: 'es', region: 'Espírito Santo (ES)', price: 'R$ 40,00' },
   { id: 'co', region: 'Centro-Oeste', price: 'R$ 40,00' },
   { id: 'sul', region: 'Sul', price: 'R$ 40,00' },
   { id: 'mt', region: 'Mato Grosso (MT)', price: 'R$ 70,00' },
