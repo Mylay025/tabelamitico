@@ -34,7 +34,7 @@ export const ShippingSection: React.FC = () => {
               </span>
             </div>
             <span className="text-xs font-mono font-bold text-red-100 bg-red-950/60 px-2 py-0.5 rounded border border-red-400/30">
-              7 REGIÕES
+              {SHIPPING_RATES.length} REGIÕES
             </span>
           </div>
 
